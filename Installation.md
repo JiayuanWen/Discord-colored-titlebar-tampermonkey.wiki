@@ -22,4 +22,4 @@
 #### Step 6a. Make sure *'Open as window'* is checked.
 <img src="https://github.com/JiayuanWen/Discord-colored-titlebar-tampermonkey/blob/main/screenshots/steps/step7.png" width="500"></img>
 
-### You should now see Discord look more like an native app when you open it. Enjoy!
+### You should now see Discord looking more like an native app when you open it. Enjoy!
